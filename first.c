@@ -4,7 +4,7 @@
 int seek_(int arr1[],int goal,int place);
 int main()
 {
-    int num=4;
+    int num=22;
     int arr1[]={1,2,3,4,5};     
     int len=sizeof(arr1)/sizeof(int);  
     int place =seek_(arr1,len,num);
